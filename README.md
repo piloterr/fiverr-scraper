@@ -15,7 +15,7 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fiverr Profile Info API](#fiverr-profile-info-api) | `/v2/fiverr/profile/info` | 1 | Extract complete public profile data from any Fiverr seller, including gigs, ratings, reviews, skills, portfolio, and consultation pricing. |
+| [Fiverr Profile Info API](#fiverr-profile-info-api) | `/v2/fiverr/profile/info` | 2 | Extract complete public profile data from any Fiverr seller, including gigs, ratings, reviews, skills, portfolio, and consultation pricing. |
 | [Fiverr Search API](#fiverr-search-api) | `/v2/fiverr/search` | 1 | Search Fiverr gigs using a direct search URL and receive paginated listings with seller information, gig titles, images, and seller levels. |
 
 ## Table of contents
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Extract complete public profile data from any Fiverr seller, including gigs, ratings, reviews, skills, portfolio, and consultation pricing.
 
-`GET | POST https://api.piloterr.com/v2/fiverr/profile/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fiverr/profile/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -426,7 +426,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/fiverr/profile/info` **1**, `/v2/fiverr/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/fiverr/profile/info` **2**, `/v2/fiverr/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Fiverr API return?
 
