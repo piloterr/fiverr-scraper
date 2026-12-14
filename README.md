@@ -454,12 +454,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Capterra Scraper API](https://github.com/piloterr/capterra-scraper)
+- [ClearedJobs Scraper API](https://github.com/piloterr/clearedjobs-scraper)
 - [Company Database Scraper API](https://github.com/piloterr/company-data-api)
 - [Crunchbase Scraper API](https://github.com/piloterr/crunchbase-scraper)
 - [Europages Scraper API](https://github.com/piloterr/europages-scraper)
-- [G2 Scraper API](https://github.com/piloterr/g2-scraper)
-- [GitHub Scraper API](https://github.com/piloterr/github-scraper)
-- [Glassdoor Scraper API](https://github.com/piloterr/glassdoor-scraper)
+- [Franchise Direct Scraper API](https://github.com/piloterr/franchisedirect-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
